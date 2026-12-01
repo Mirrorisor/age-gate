@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Verifier fork d12dc11: upstream #98 merged in, so every https list the verifier fetches (ETSI list, list of trusted lists, VICAL) has a 30-second timeout and a 16 MiB limit, and a failed fetch stops startup with a clear error.
 - Verifier fork ef89d45: upstream #94 merged in (an `etsi_xml` source can require the list's signature from named signers, `etsi_xml_signers`, and a list past its `NextUpdate` is refused). The example config uses PEM certificates, so nothing changes for it.
 - Verifier fork aa936c7: its image now installs Debian's security updates when built (6 high advisories, among them libpam CVE-2025-6020, found by the fork's weekly Audit).
 - Verifier fork 51243bc: upstream #92 merged in, so a trust anchor outside its own validity period no longer vouches for the certificates it issued (`--check-cert` reports the same).

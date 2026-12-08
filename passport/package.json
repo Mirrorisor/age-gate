@@ -9,5 +9,8 @@
   "dependencies": {
     "@zkpassport/sdk": "0.21.0",
     "qrcode": "1.5.4"
+  },
+  "overrides": {
+    "ws": "8.23.0"
   }
 }

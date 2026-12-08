@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Verifier fork e74c3d2: upstream release 0.6.0 merged in (pylongfellow 0.9.0; a proof whose device-signed part carries extra data is now refused).
 - Verifier fork f6f8ffa: upstream #97 merged in, so a trust-list download that answers with a redirect is refused (in the fork, for every list it fetches).
 - Verifier fork d12dc11: upstream #98 merged in, so every https list the verifier fetches (ETSI list, list of trusted lists, VICAL) has a 30-second timeout and a 16 MiB limit, and a failed fetch stops startup with a clear error.
 - Verifier fork ef89d45: upstream #94 merged in (an `etsi_xml` source can require the list's signature from named signers, `etsi_xml_signers`, and a list past its `NextUpdate` is refused). The example config uses PEM certificates, so nothing changes for it.
